@@ -219,7 +219,6 @@ h4,
   margin-right: 20px;
 }
 
-
 .phone a {
   display: flex;
   align-items: center;
@@ -228,7 +227,7 @@ h4,
   font-weight: 700;
   color: #010101;
 }
-.phone a:hover{
+.phone a:hover {
   color: #ed017f;
 }
 
@@ -621,7 +620,7 @@ h4,
   align-items: center;
   margin-top: 50px;
 }
-.footer-phone a{ 
+.footer-phone a {
   font-family: "metropolis";
   font-weight: 600;
   line-height: 1.5;
@@ -631,14 +630,16 @@ h4,
   color: #010101;
   font-size: 17px;
 }
-.footer-phone a img{
+.footer-phone a img {
   margin-right: 11px;
 }
-.footer-phone a:hover{
+.footer-phone a:hover {
   color: #ed017f;
 }
 
 /* ==================== 1199 Responsive ============== */
+@media (max-width: 1199px) {
+}
 
 /* ================= 1024px Responsive ================= */
 @media (max-width: 1024px) {
@@ -754,6 +755,9 @@ h4,
 
 /*================Responsive 991px=================*/
 @media (max-width: 991px) {
+  .navlinks {
+    display: none;
+  }
   h1 {
     font-size: 40px;
     text-align: center;
@@ -761,6 +765,18 @@ h4,
   .banner p {
     text-align: center;
   }
+  .experience .col25 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    text-align: center;
+  }
+
+  .experience .col25 > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
   .col40,
   .col60 {
     flex: 0 0 100%;
@@ -791,10 +807,56 @@ h4,
     flex: 0 0 50%;
     max-width: 50%;
   }
+
+  .results .result-item .col25 {
+    display: flex;
+    justify-content: center;
+  }
+
+  .result-items,
+  .result-item {
+    text-align: center;
+  }
+
+  .result-items {
+    margin-top: 91px;
+  }
+
+  .result-item {
+    margin-top: 55px;
+  }
+
+  /* number center */
+  .number {
+    text-align: center;
+  }
+
+  /* label center */
+  .label {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
   .footer .col20 {
     flex: 0 0 50%;
     max-width: 50%;
     margin-bottom: 40px;
+  }
+  .footer .col20 {
+    text-align: center;
+  }
+
+  .footer-content p {
+    max-width: 100%;
+    margin: 0 auto 20px;
+  }
+  .footer-social {
+    display: flex;
+    justify-content: center;
+  }
+  .footer-phone {
+    justify-content: center;
+    margin-top: 20px;
   }
 
   .footer-phone {
@@ -814,9 +876,6 @@ h4,
   }
 
   /* ========= NAVBAR ========= */
-  .navlinks {
-    display: none;
-  }
 
   .headerbtn {
     display: flex;
@@ -1153,6 +1212,7 @@ h4,
   .service-card3 h3,
   .service-card4 h3 {
     font-size: 16px;
+    flex-direction: column;
   }
 
   /* Fix Arrow */
@@ -1202,8 +1262,6 @@ h4,
   }
 }
 
-
-
 /* ================= 375px Responsive ================= */
 @media (max-width: 375px) {
   /* ========= GLOBAL ========= */
@@ -1227,7 +1285,6 @@ h4,
   .container {
     padding: 0 12px;
   }
-
 
   /* ========= NAVBAR ========= */
   .logo {
